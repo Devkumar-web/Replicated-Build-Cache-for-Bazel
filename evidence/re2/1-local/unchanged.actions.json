@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Compiling testinstall.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.056549095
+  },
+  {
+    "name": "Compiling re2/bitstate.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.03292669
+  },
+  {
+    "name": "Compiling re2/compile.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.485455031
+  },
+  {
+    "name": "Compiling re2/dfa.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.720303937
+  },
+  {
+    "name": "Compiling re2/filtered_re2.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.073190685
+  },
+  {
+    "name": "Compiling re2/mimics_pcre.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 0.654982404
+  },
+  {
+    "name": "Compiling re2/nfa.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.173689404
+  },
+  {
+    "name": "Compiling re2/onepass.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.143489896
+  },
+  {
+    "name": "Compiling re2/parse.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.132515115
+  },
+  {
+    "name": "Compiling re2/perl_groups.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 0.028173533
+  },
+  {
+    "name": "Compiling re2/prefilter.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.025063592
+  },
+  {
+    "name": "Compiling re2/prefilter_tree.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.57499665
+  },
+  {
+    "name": "Compiling re2/prog.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.561071027
+  },
+  {
+    "name": "Compiling re2/re2.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.23465718
+  },
+  {
+    "name": "Compiling re2/regexp.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.648939317
+  },
+  {
+    "name": "Compiling util/rune.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 0.091780783
+  },
+  {
+    "name": "Compiling re2/set.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.325055263
+  },
+  {
+    "name": "Compiling re2/simplify.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 1.045401413
+  },
+  {
+    "name": "Compiling re2/stringpiece.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 0.429650384
+  },
+  {
+    "name": "Compiling util/strutil.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 0.628178355
+  },
+  {
+    "name": "Compiling re2/tostring.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 0.883610321
+  },
+  {
+    "name": "Compiling re2/unicode_casefold.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 0.064437036
+  },
+  {
+    "name": "Compiling re2/unicode_groups.cc",
+    "kind": "CppCompile",
+    "runner": "local",
+    "seconds": 0.108046389
+  },
+  {
+    "name": "Linking libre2.a",
+    "kind": "CppArchive",
+    "runner": "local",
+    "seconds": 0.049457053
+  },
+  {
+    "name": "Linking cache_probe",
+    "kind": "CppLink",
+    "runner": "local",
+    "seconds": 0.156735512
+  }
+]

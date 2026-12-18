@@ -1,0 +1,17 @@
+cache_local_blob_bytes 0
+cache_get_hits_total 10
+cache_get_misses_total 2
+cache_read_retries_total 0
+cache_upload_bytes_total 400078
+cache_download_bytes_total 1000000
+cache_request_duration_seconds_count 16
+cache_request_duration_seconds_sum 2.030758812
+cache_repair_backlog 2
+cache_repairs_total 0
+cache_repair_bytes_total 0
+cache_repair_duration_seconds_sum 0.0
+cache_corrupt_copies_total 0
+cache_evicted_actions_total 1
+cache_reserved_replica_bytes 1800000
+cache_filesystem_usable_bytes 985608192
+cache_filesystem_used_bytes 6985527296

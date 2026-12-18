@@ -1,0 +1,22 @@
+digraph cache {
+ graph [rankdir=LR, bgcolor="white", pad=0.3, nodesep=0.45, ranksep=0.6, fontname="DejaVu Sans", label="Replicated Bazel build cache", labelloc=t, fontsize=19];
+ node [shape=box, style="rounded,filled", fontname="DejaVu Sans", color="#365870", fillcolor="#edf5fa", margin="0.16,0.12"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#456172"];
+ worker [label="Bazel worker\ncompile or reuse"];
+ subgraph cluster_gateway {
+ label="Java 21 · Spring Boot gateway"; color="#92b7c9"; style=rounded;
+ api [label="HTTP action cache + CAS\nvalidate digest and references"];
+ meta [shape=cylinder, label="SQLite (WAL)\nactions, references, replicas, budget"];
+ placement [label="Replica selection\nrank nodes by artifact digest"];
+ sweep [label="Maintenance worker\nverify, repair and reclaim"];
+ api -> meta [label="lookup / commit"];
+ api -> placement [label="read / write"];
+ sweep -> meta [label="scan"];
+ }
+ worker -> api [label="GET / PUT"];
+ node [shape=cylinder, color="#487458", fillcolor="#eff7ee"];
+ a [label="Node A\nCAS files"]; b [label="Node B\nCAS files"]; c [label="Node C\nCAS files"];
+ {rank=same; a; b; c}
+ placement -> a; placement -> b; placement -> c;
+ sweep -> placement [label="repair via node HTTP"];
+}

@@ -1,0 +1,179 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.12)
+
+2026-12-14T10:37:50.695Z  INFO 3758 --- [           main] dev.buildcache.Gateway                   : Starting Gateway v0.6.0 using Java 21.0.13.1 with PID 3758 (/workspace/replicated-build-cache/bin/gateway.jar started by agent in /workspace/replicated-build-cache)
+2026-12-14T10:37:50.698Z  INFO 3758 --- [           main] dev.buildcache.Gateway                   : No active profile set, falling back to 1 default profile: "default"
+2026-12-14T10:37:52.064Z  INFO 3758 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 44501 (http)
+2026-12-14T10:37:52.082Z  INFO 3758 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-14T10:37:52.083Z  INFO 3758 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-12-14T10:37:52.121Z  INFO 3758 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-14T10:37:52.136Z  INFO 3758 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1356 ms
+2026-12-14T10:37:53.111Z  INFO 3758 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 44501 (http) with context path '/'
+2026-12-14T10:37:53.146Z  INFO 3758 --- [           main] dev.buildcache.Gateway                   : Started Gateway in 3.146 seconds (process running for 3.91)
+2026-12-14T10:37:53.258Z  INFO 3758 --- [.1-44501-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-14T10:37:53.258Z  INFO 3758 --- [.1-44501-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-14T10:37:53.259Z  INFO 3758 --- [.1-44501-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-14T10:38:22.239Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=4cd24a2d371b6b9bde22669a4e8aacff43fe6916324791c350194724ac71d9fa
+2026-12-14T10:38:22.254Z  INFO 3758 --- [.1-44501-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=c6689b577e7280526868191d428e0684f3898cfae8c8a66f1dabed342de49207
+2026-12-14T10:38:22.261Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=7b7611a8dd6b0f16ed70d8d8eac608ce269a93ecd92f3ef4529f0bb01d390a6f
+2026-12-14T10:38:22.268Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=b283b6ba4a66ac3b99032afec65f99e2275f5ff84cdd5c93182383082c518e79
+2026-12-14T10:38:22.326Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=93e72f5d1d4478fb552e7a79908621f50e882d6b6f21a4287092c4beae6b42c5
+2026-12-14T10:38:22.349Z  INFO 3758 --- [.1-44501-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=6b540315a14fc9facf4d936ec89462336357283ba6a19bc6ba294d5f85466a2a
+2026-12-14T10:38:22.376Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=4c6526b506b4be5db82f4d700bfcc1d8136450a04bfb85502e03ab546722c2d2
+2026-12-14T10:38:22.383Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=f60fab5ca02f3a6095c135528742e96af764fbaed5f75c2898839544645a14bb
+2026-12-14T10:38:22.407Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=ac22d66291a920dbbc56da324b2e51c7cba8dd96ab81080fdca583b6ea16d45c
+2026-12-14T10:38:22.417Z  INFO 3758 --- [.1-44501-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5849e7e339b14359dbe95eae1970fcd8b00570fd93ab6ea122966964f72abf40
+2026-12-14T10:38:22.460Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=cbd67b56563366bea504de6a6d57d2bb7539a710f0186d4f25e5071a81368a30
+2026-12-14T10:38:22.470Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=49e3181e68e1c9fe5a8fc24e74fa7d3b1e2744f49b412efd914cf2e0868de3b9
+2026-12-14T10:38:22.480Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=3e4f95c368e0171846ef6c0d5980524f940117eb25193e6175d2d1ffce7db4f1
+2026-12-14T10:38:22.486Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=c88c35b64b1e66e5744c5b0fb73342bc7c3f4c8ae9266cf6c27366f5c19de5c7
+2026-12-14T10:38:22.544Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=d59ebc4be68630e9e61fa5c1fef9e7b671aa27bce5d1617e6c0595dd55d43190
+2026-12-14T10:38:22.549Z  INFO 3758 --- [.1-44501-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c3e3091c0fa2449a2c6cb6f50cf6bd1f0ce89fb33eeca1075646d8b3dd4582d3
+2026-12-14T10:38:22.560Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=283091d96851f499ac313364c89d607d9693b3fc17381bae61ceda254eac2711
+2026-12-14T10:38:22.574Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=396fa8dba5a6b59b76408efd6b254bb88cddae4b109a7cbb3a7b7dec67eb6826
+2026-12-14T10:38:22.654Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=a91f5d9394c4ebd3ed7ba7defa606db2f75502a4a07ad3089e3c74d019de88c9
+2026-12-14T10:38:22.665Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=775c7f9f71af67e27b6f15207d057dd17a49eb5d22b193af1562a77a858a26bd
+2026-12-14T10:38:22.697Z  INFO 3758 --- [.1-44501-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=6ed84b182c7011b006a4d5d1f50fcfc271251e6d9316e6a530b209848f7a83ac
+2026-12-14T10:38:22.735Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=80aaf7cee7d9e0d897cef23e8ca3ef6c7c84442e1ebe847898e592a8155c3272
+2026-12-14T10:38:22.742Z  INFO 3758 --- [.1-44501-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=e5f7b01812efe9454fbe8cab2468df0d9337040c73c1b0f292bea1f328aa0422
+2026-12-14T10:38:22.755Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=8ee5431d38de27c0f6986760bdc94acef96c8f2b3d4d46dc7c3eb3f0b2492eeb
+2026-12-14T10:38:22.790Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c513c01dca874e6c5c8643e3aa343d484d4eadc03a3326d53e977b851654e881
+2026-12-14T10:38:22.799Z  INFO 3758 --- [.1-44501-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=c847c1336f3ffd21f47c46caf47f0e176257e99294a80776d467f8a2517e07bb
+2026-12-14T10:38:22.807Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5c610c15a3f34691d7db3f32bc6bae6d982ffe6051d9a1dcaee9ecad5fca958f
+2026-12-14T10:38:22.812Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=aedceba8f4298ab71ea1a1ea5dfc70db81213b253311e45e1f46e612fd0ac556
+2026-12-14T10:38:22.866Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=a613096d7bde37c7f18302f0a2881aedff0973644f72b4d6f5a8ef2b88b6310f
+2026-12-14T10:38:22.871Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=88785a1d37e78f4eb4e34e42db870f988b9a33170ad921fb0dc76e58acc5f0f6
+2026-12-14T10:38:22.880Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=2fbb70dce861377b7419526baee6d19c0df23ab0e092794f1260e0c0077ec5ce
+2026-12-14T10:38:22.895Z  INFO 3758 --- [.1-44501-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=262b3c09321be508284a5d666c81da7b9908b8ae87a052bf7272137ca84c133c
+2026-12-14T10:38:22.964Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=9184262a28d4254fa73cd3d31f1e5a458ef626853394009e6a66f20ace73abff
+2026-12-14T10:38:22.972Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=01463ea59251a00a8b73edf8540e3de4c5e91bb9ca8f0c831a846807d6573283
+2026-12-14T10:38:23.000Z  INFO 3758 --- [.1-44501-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=5055196355d22e407b1fea69c3c8240e9e4cf1771bba2f675fb91de34e30da82
+2026-12-14T10:38:23.008Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=19b8b96a5ae8bf6e76f798e5aa70201d2c55b1de6bd6f63d3460dfd891d2f5ac
+2026-12-14T10:38:23.045Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=d1473c834aedf721e5a8a3c58f131c82ff3b804c60100b3d0efaa3faf475e654
+2026-12-14T10:38:23.053Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=55dd29de33b365c21cc65273331eabeccd0c5aec9f297ccad8bf7d606e9abeb9
+2026-12-14T10:38:23.085Z  INFO 3758 --- [.1-44501-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5a5b18c0a870a3d51fe5374ba81116d099e0578c4ba9d7b1669d7f485051fddb
+2026-12-14T10:38:23.096Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5c26ac33380b6b026eaa3dad029958f5b4f159a5c0d9f7e6d4fe52c210b8f112
+2026-12-14T10:38:23.103Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=92a823ec950060a887731b7258d1c886a38de0e3009f30742a4ddbf528757f76
+2026-12-14T10:38:23.112Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=523489cb89eea3601fd9e49a33b019640dec8d3a938f7793597b85fb6380c5ad
+2026-12-14T10:38:23.281Z  INFO 3758 --- [.1-44501-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=24bd67009012321f089cde1daa3cb277f8e806432ad1d9b35f35b552e78b9243
+2026-12-14T10:38:23.295Z  INFO 3758 --- [.1-44501-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=d0b3ed891bfbcb4f99df187a3b20b08533ecc67b1652af0fe5f72ecb76ebb8ef
+2026-12-14T10:38:23.345Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=beeb665feb6b6da9ee34759a89c8f26c0fde1c4d36e40cdfe0e8dafaf0cd833c
+2026-12-14T10:38:23.358Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=38aaf6fc20c64bdad6a39fe661fc32b870eb5a00dbf231ab6535464a6fd41b6a
+2026-12-14T10:38:23.478Z  INFO 3758 --- [.1-44501-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=183d5a774dbe041d417282f3339fd940a2a7e28fb13a5be4d253b6518703ce67
+2026-12-14T10:38:23.652Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=ed7e5fcc427ce030a4c4eb257d66e97170e6fd74ddbf67759a1478ecc05f40ec
+2026-12-14T10:38:35.610Z  INFO 3758 --- [.1-44501-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=c6689b577e7280526868191d428e0684f3898cfae8c8a66f1dabed342de49207
+2026-12-14T10:38:35.641Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=4cd24a2d371b6b9bde22669a4e8aacff43fe6916324791c350194724ac71d9fa
+2026-12-14T10:38:35.673Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=7b7611a8dd6b0f16ed70d8d8eac608ce269a93ecd92f3ef4529f0bb01d390a6f
+2026-12-14T10:38:35.685Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=b283b6ba4a66ac3b99032afec65f99e2275f5ff84cdd5c93182383082c518e79
+2026-12-14T10:38:35.785Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=4c6526b506b4be5db82f4d700bfcc1d8136450a04bfb85502e03ab546722c2d2
+2026-12-14T10:38:35.794Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=6b540315a14fc9facf4d936ec89462336357283ba6a19bc6ba294d5f85466a2a
+2026-12-14T10:38:35.800Z  INFO 3758 --- [.1-44501-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=f60fab5ca02f3a6095c135528742e96af764fbaed5f75c2898839544645a14bb
+2026-12-14T10:38:35.806Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=93e72f5d1d4478fb552e7a79908621f50e882d6b6f21a4287092c4beae6b42c5
+2026-12-14T10:38:35.877Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=cbd67b56563366bea504de6a6d57d2bb7539a710f0186d4f25e5071a81368a30
+2026-12-14T10:38:35.883Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=49e3181e68e1c9fe5a8fc24e74fa7d3b1e2744f49b412efd914cf2e0868de3b9
+2026-12-14T10:38:35.891Z  INFO 3758 --- [.1-44501-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5849e7e339b14359dbe95eae1970fcd8b00570fd93ab6ea122966964f72abf40
+2026-12-14T10:38:35.897Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=ac22d66291a920dbbc56da324b2e51c7cba8dd96ab81080fdca583b6ea16d45c
+2026-12-14T10:38:35.970Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=d59ebc4be68630e9e61fa5c1fef9e7b671aa27bce5d1617e6c0595dd55d43190
+2026-12-14T10:38:35.977Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=3e4f95c368e0171846ef6c0d5980524f940117eb25193e6175d2d1ffce7db4f1
+2026-12-14T10:38:35.982Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c3e3091c0fa2449a2c6cb6f50cf6bd1f0ce89fb33eeca1075646d8b3dd4582d3
+2026-12-14T10:38:35.994Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=c88c35b64b1e66e5744c5b0fb73342bc7c3f4c8ae9266cf6c27366f5c19de5c7
+2026-12-14T10:38:36.072Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=775c7f9f71af67e27b6f15207d057dd17a49eb5d22b193af1562a77a858a26bd
+2026-12-14T10:38:36.078Z  INFO 3758 --- [.1-44501-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=a91f5d9394c4ebd3ed7ba7defa606db2f75502a4a07ad3089e3c74d019de88c9
+2026-12-14T10:38:36.106Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=396fa8dba5a6b59b76408efd6b254bb88cddae4b109a7cbb3a7b7dec67eb6826
+2026-12-14T10:38:36.111Z  INFO 3758 --- [.1-44501-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=283091d96851f499ac313364c89d607d9693b3fc17381bae61ceda254eac2711
+2026-12-14T10:38:36.189Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=6ed84b182c7011b006a4d5d1f50fcfc271251e6d9316e6a530b209848f7a83ac
+2026-12-14T10:38:36.193Z  INFO 3758 --- [.1-44501-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=80aaf7cee7d9e0d897cef23e8ca3ef6c7c84442e1ebe847898e592a8155c3272
+2026-12-14T10:38:36.292Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c513c01dca874e6c5c8643e3aa343d484d4eadc03a3326d53e977b851654e881
+2026-12-14T10:38:36.298Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5c610c15a3f34691d7db3f32bc6bae6d982ffe6051d9a1dcaee9ecad5fca958f
+2026-12-14T10:38:36.391Z  INFO 3758 --- [.1-44501-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=a613096d7bde37c7f18302f0a2881aedff0973644f72b4d6f5a8ef2b88b6310f
+2026-12-14T10:38:36.399Z  INFO 3758 --- [.1-44501-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=88785a1d37e78f4eb4e34e42db870f988b9a33170ad921fb0dc76e58acc5f0f6
+2026-12-14T10:38:36.469Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=01463ea59251a00a8b73edf8540e3de4c5e91bb9ca8f0c831a846807d6573283
+2026-12-14T10:38:36.473Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=9184262a28d4254fa73cd3d31f1e5a458ef626853394009e6a66f20ace73abff
+2026-12-14T10:38:36.565Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=d1473c834aedf721e5a8a3c58f131c82ff3b804c60100b3d0efaa3faf475e654
+2026-12-14T10:38:36.568Z  INFO 3758 --- [.1-44501-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=55dd29de33b365c21cc65273331eabeccd0c5aec9f297ccad8bf7d606e9abeb9
+2026-12-14T10:38:36.603Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=92a823ec950060a887731b7258d1c886a38de0e3009f30742a4ddbf528757f76
+2026-12-14T10:38:36.610Z  INFO 3758 --- [.1-44501-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=523489cb89eea3601fd9e49a33b019640dec8d3a938f7793597b85fb6380c5ad
+2026-12-14T10:38:36.667Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=38aaf6fc20c64bdad6a39fe661fc32b870eb5a00dbf231ab6535464a6fd41b6a
+2026-12-14T10:38:36.680Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=beeb665feb6b6da9ee34759a89c8f26c0fde1c4d36e40cdfe0e8dafaf0cd833c
+2026-12-14T10:38:36.764Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=d0b3ed891bfbcb4f99df187a3b20b08533ecc67b1652af0fe5f72ecb76ebb8ef
+2026-12-14T10:38:36.772Z  INFO 3758 --- [.1-44501-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=24bd67009012321f089cde1daa3cb277f8e806432ad1d9b35f35b552e78b9243
+2026-12-14T10:38:36.860Z  INFO 3758 --- [.1-44501-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5a5b18c0a870a3d51fe5374ba81116d099e0578c4ba9d7b1669d7f485051fddb
+2026-12-14T10:38:36.867Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5c26ac33380b6b026eaa3dad029958f5b4f159a5c0d9f7e6d4fe52c210b8f112
+2026-12-14T10:38:36.942Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=19b8b96a5ae8bf6e76f798e5aa70201d2c55b1de6bd6f63d3460dfd891d2f5ac
+2026-12-14T10:38:36.953Z  INFO 3758 --- [.1-44501-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=5055196355d22e407b1fea69c3c8240e9e4cf1771bba2f675fb91de34e30da82
+2026-12-14T10:38:37.005Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=2fbb70dce861377b7419526baee6d19c0df23ab0e092794f1260e0c0077ec5ce
+2026-12-14T10:38:37.036Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=262b3c09321be508284a5d666c81da7b9908b8ae87a052bf7272137ca84c133c
+2026-12-14T10:38:37.074Z  INFO 3758 --- [.1-44501-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=c847c1336f3ffd21f47c46caf47f0e176257e99294a80776d467f8a2517e07bb
+2026-12-14T10:38:37.079Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=aedceba8f4298ab71ea1a1ea5dfc70db81213b253311e45e1f46e612fd0ac556
+2026-12-14T10:38:57.943Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=183d5a774dbe041d417282f3339fd940a2a7e28fb13a5be4d253b6518703ce67
+2026-12-14T10:38:58.093Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=ed7e5fcc427ce030a4c4eb257d66e97170e6fd74ddbf67759a1478ecc05f40ec
+2026-12-14T10:39:09.677Z  WARN 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=7b7611a8dd6b0f16ed70d8d8eac608ce269a93ecd92f3ef4529f0bb01d390a6f
+2026-12-14T10:39:09.681Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=7b7611a8dd6b0f16ed70d8d8eac608ce269a93ecd92f3ef4529f0bb01d390a6f
+2026-12-14T10:39:09.683Z  WARN 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=b283b6ba4a66ac3b99032afec65f99e2275f5ff84cdd5c93182383082c518e79
+2026-12-14T10:39:09.692Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=b283b6ba4a66ac3b99032afec65f99e2275f5ff84cdd5c93182383082c518e79
+2026-12-14T10:39:09.693Z  WARN 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=c6689b577e7280526868191d428e0684f3898cfae8c8a66f1dabed342de49207
+2026-12-14T10:39:09.697Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c6689b577e7280526868191d428e0684f3898cfae8c8a66f1dabed342de49207
+2026-12-14T10:39:09.703Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=4cd24a2d371b6b9bde22669a4e8aacff43fe6916324791c350194724ac71d9fa
+2026-12-14T10:39:09.807Z  WARN 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=4c6526b506b4be5db82f4d700bfcc1d8136450a04bfb85502e03ab546722c2d2
+2026-12-14T10:39:09.813Z  INFO 3758 --- [.1-44501-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=4c6526b506b4be5db82f4d700bfcc1d8136450a04bfb85502e03ab546722c2d2
+2026-12-14T10:39:09.838Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=93e72f5d1d4478fb552e7a79908621f50e882d6b6f21a4287092c4beae6b42c5
+2026-12-14T10:39:09.848Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=f60fab5ca02f3a6095c135528742e96af764fbaed5f75c2898839544645a14bb
+2026-12-14T10:39:09.854Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=6b540315a14fc9facf4d936ec89462336357283ba6a19bc6ba294d5f85466a2a
+2026-12-14T10:39:09.893Z  WARN 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=49e3181e68e1c9fe5a8fc24e74fa7d3b1e2744f49b412efd914cf2e0868de3b9
+2026-12-14T10:39:09.896Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=49e3181e68e1c9fe5a8fc24e74fa7d3b1e2744f49b412efd914cf2e0868de3b9
+2026-12-14T10:39:09.899Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5849e7e339b14359dbe95eae1970fcd8b00570fd93ab6ea122966964f72abf40
+2026-12-14T10:39:09.901Z  WARN 3758 --- [.1-44501-exec-1] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=cbd67b56563366bea504de6a6d57d2bb7539a710f0186d4f25e5071a81368a30
+2026-12-14T10:39:09.907Z  INFO 3758 --- [.1-44501-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=cbd67b56563366bea504de6a6d57d2bb7539a710f0186d4f25e5071a81368a30
+2026-12-14T10:39:09.908Z  WARN 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=ac22d66291a920dbbc56da324b2e51c7cba8dd96ab81080fdca583b6ea16d45c
+2026-12-14T10:39:09.915Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=ac22d66291a920dbbc56da324b2e51c7cba8dd96ab81080fdca583b6ea16d45c
+2026-12-14T10:39:09.975Z  WARN 3758 --- [.1-44501-exec-2] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=c88c35b64b1e66e5744c5b0fb73342bc7c3f4c8ae9266cf6c27366f5c19de5c7
+2026-12-14T10:39:09.978Z  INFO 3758 --- [.1-44501-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c88c35b64b1e66e5744c5b0fb73342bc7c3f4c8ae9266cf6c27366f5c19de5c7
+2026-12-14T10:39:09.984Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=3e4f95c368e0171846ef6c0d5980524f940117eb25193e6175d2d1ffce7db4f1
+2026-12-14T10:39:10.064Z  INFO 3758 --- [.1-44501-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c3e3091c0fa2449a2c6cb6f50cf6bd1f0ce89fb33eeca1075646d8b3dd4582d3
+2026-12-14T10:39:10.111Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=d59ebc4be68630e9e61fa5c1fef9e7b671aa27bce5d1617e6c0595dd55d43190
+2026-12-14T10:39:10.166Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=a91f5d9394c4ebd3ed7ba7defa606db2f75502a4a07ad3089e3c74d019de88c9
+2026-12-14T10:39:10.177Z  INFO 3758 --- [.1-44501-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=775c7f9f71af67e27b6f15207d057dd17a49eb5d22b193af1562a77a858a26bd
+2026-12-14T10:39:10.247Z  INFO 3758 --- [.1-44501-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=396fa8dba5a6b59b76408efd6b254bb88cddae4b109a7cbb3a7b7dec67eb6826
+2026-12-14T10:39:10.253Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=e5f7b01812efe9454fbe8cab2468df0d9337040c73c1b0f292bea1f328aa0422
+2026-12-14T10:39:10.258Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=8ee5431d38de27c0f6986760bdc94acef96c8f2b3d4d46dc7c3eb3f0b2492eeb
+2026-12-14T10:39:10.261Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=283091d96851f499ac313364c89d607d9693b3fc17381bae61ceda254eac2711
+2026-12-14T10:39:10.340Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5c610c15a3f34691d7db3f32bc6bae6d982ffe6051d9a1dcaee9ecad5fca958f
+2026-12-14T10:39:10.347Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=80aaf7cee7d9e0d897cef23e8ca3ef6c7c84442e1ebe847898e592a8155c3272
+2026-12-14T10:39:10.358Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=6ed84b182c7011b006a4d5d1f50fcfc271251e6d9316e6a530b209848f7a83ac
+2026-12-14T10:39:10.365Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c513c01dca874e6c5c8643e3aa343d484d4eadc03a3326d53e977b851654e881
+2026-12-14T10:39:10.437Z  INFO 3758 --- [.1-44501-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=a613096d7bde37c7f18302f0a2881aedff0973644f72b4d6f5a8ef2b88b6310f
+2026-12-14T10:39:10.441Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=aedceba8f4298ab71ea1a1ea5dfc70db81213b253311e45e1f46e612fd0ac556
+2026-12-14T10:39:10.451Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=c847c1336f3ffd21f47c46caf47f0e176257e99294a80776d467f8a2517e07bb
+2026-12-14T10:39:10.464Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=88785a1d37e78f4eb4e34e42db870f988b9a33170ad921fb0dc76e58acc5f0f6
+2026-12-14T10:39:10.513Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=262b3c09321be508284a5d666c81da7b9908b8ae87a052bf7272137ca84c133c
+2026-12-14T10:39:10.515Z  WARN 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=2fbb70dce861377b7419526baee6d19c0df23ab0e092794f1260e0c0077ec5ce
+2026-12-14T10:39:10.541Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=2fbb70dce861377b7419526baee6d19c0df23ab0e092794f1260e0c0077ec5ce
+2026-12-14T10:39:10.551Z  WARN 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=01463ea59251a00a8b73edf8540e3de4c5e91bb9ca8f0c831a846807d6573283
+2026-12-14T10:39:10.561Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=01463ea59251a00a8b73edf8540e3de4c5e91bb9ca8f0c831a846807d6573283
+2026-12-14T10:39:10.563Z  WARN 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=9184262a28d4254fa73cd3d31f1e5a458ef626853394009e6a66f20ace73abff
+2026-12-14T10:39:10.569Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=9184262a28d4254fa73cd3d31f1e5a458ef626853394009e6a66f20ace73abff
+2026-12-14T10:39:10.610Z  INFO 3758 --- [.1-44501-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=5055196355d22e407b1fea69c3c8240e9e4cf1771bba2f675fb91de34e30da82
+2026-12-14T10:39:10.645Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=19b8b96a5ae8bf6e76f798e5aa70201d2c55b1de6bd6f63d3460dfd891d2f5ac
+2026-12-14T10:39:10.674Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=d1473c834aedf721e5a8a3c58f131c82ff3b804c60100b3d0efaa3faf475e654
+2026-12-14T10:39:10.678Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=55dd29de33b365c21cc65273331eabeccd0c5aec9f297ccad8bf7d606e9abeb9
+2026-12-14T10:39:10.744Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5c26ac33380b6b026eaa3dad029958f5b4f159a5c0d9f7e6d4fe52c210b8f112
+2026-12-14T10:39:10.755Z  INFO 3758 --- [.1-44501-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=523489cb89eea3601fd9e49a33b019640dec8d3a938f7793597b85fb6380c5ad
+2026-12-14T10:39:10.757Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5a5b18c0a870a3d51fe5374ba81116d099e0578c4ba9d7b1669d7f485051fddb
+2026-12-14T10:39:10.761Z  WARN 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=92a823ec950060a887731b7258d1c886a38de0e3009f30742a4ddbf528757f76
+2026-12-14T10:39:10.769Z  INFO 3758 --- [1-44501-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=92a823ec950060a887731b7258d1c886a38de0e3009f30742a4ddbf528757f76
+2026-12-14T10:39:10.793Z  WARN 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=beeb665feb6b6da9ee34759a89c8f26c0fde1c4d36e40cdfe0e8dafaf0cd833c
+2026-12-14T10:39:10.798Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=beeb665feb6b6da9ee34759a89c8f26c0fde1c4d36e40cdfe0e8dafaf0cd833c
+2026-12-14T10:39:10.843Z  INFO 3758 --- [.1-44501-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=38aaf6fc20c64bdad6a39fe661fc32b870eb5a00dbf231ab6535464a6fd41b6a
+2026-12-14T10:39:10.878Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=24bd67009012321f089cde1daa3cb277f8e806432ad1d9b35f35b552e78b9243
+2026-12-14T10:39:10.881Z  WARN 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=d0b3ed891bfbcb4f99df187a3b20b08533ecc67b1652af0fe5f72ecb76ebb8ef
+2026-12-14T10:39:10.884Z  INFO 3758 --- [.1-44501-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=d0b3ed891bfbcb4f99df187a3b20b08533ecc67b1652af0fe5f72ecb76ebb8ef
+2026-12-14T10:39:10.953Z  INFO 3758 --- [.1-44501-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=183d5a774dbe041d417282f3339fd940a2a7e28fb13a5be4d253b6518703ce67
+2026-12-14T10:39:11.057Z  WARN 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=ed7e5fcc427ce030a4c4eb257d66e97170e6fd74ddbf67759a1478ecc05f40ec
+2026-12-14T10:39:11.066Z  INFO 3758 --- [.1-44501-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=ed7e5fcc427ce030a4c4eb257d66e97170e6fd74ddbf67759a1478ecc05f40ec

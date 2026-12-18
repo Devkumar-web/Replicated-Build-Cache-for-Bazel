@@ -1,0 +1,17 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "topology": "single host, loopback",
+  "compiler": "14.2.0",
+  "bazel": "6.5.0",
+  "re2": "5723bb8950318135ed9cf4fc76bed988a087f536",
+  "trials": 2,
+  "backend": "all",
+  "jobs": 2,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cpu_quota": "200000 100000",
+  "java": "openjdk version \"21.0.13.1\" 2026-11-17 LTS\nOpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)\nOpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)",
+  "worker_bazel_sha256": "a40ac69263440761199fcb8da47ad4e3f328cbe79ffbf4ecc14e5ba252857307",
+  "bundled_gateway_sha256": "f3d99c82378cba6d8079d315fb0db1fdcd8cdd33c76ad8b7f81006e570778a7e",
+  "bazel_remote_sha256": "4a5c0a18f4e3785a85677e5a35697eb6f357de8e08666114efb072e26b31d9c7",
+  "external_outage": false
+}

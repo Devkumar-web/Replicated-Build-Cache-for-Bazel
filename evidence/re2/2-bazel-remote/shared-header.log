@@ -1,0 +1,27 @@
+INFO: Invocation ID: fd0b89d0-de91-4d9b-b44f-e8d9ffc1d795
+Loading: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //:cache_probe (1 packages loaded, 0 targets configured)
+Analyzing: target //:cache_probe (29 packages loaded, 6 targets configured)
+Analyzing: target //:cache_probe (29 packages loaded, 6 targets configured)
+Analyzing: target //:cache_probe (32 packages loaded, 125 targets configured)
+INFO: Analyzed target //:cache_probe (36 packages loaded, 202 targets configured).
+INFO: Found 1 target...
+[0 / 28] [Prepa] BazelWorkspaceStatusAction stable-status.txt
+[5 / 30] Compiling testinstall.cc; 0s local, remote-cache ... (3 actions, 2 running)
+[10 / 30] Compiling re2/tostring.cc; 0s local, remote-cache ... (4 actions running)
+[13 / 30] Compiling re2/compile.cc; 0s local, remote-cache ... (4 actions running)
+[14 / 30] Compiling re2/compile.cc; 1s local, remote-cache ... (4 actions running)
+[16 / 30] Compiling re2/dfa.cc; 0s local, remote-cache ... (4 actions running)
+[17 / 30] Compiling re2/regexp.cc; 1s local, remote-cache ... (4 actions running)
+[19 / 30] Compiling re2/re2.cc; 0s local, remote-cache ... (4 actions running)
+[21 / 30] Compiling re2/nfa.cc; 0s local, remote-cache ... (4 actions running)
+[23 / 30] Compiling re2/onepass.cc; 0s local, remote-cache ... (4 actions running)
+[24 / 30] Compiling re2/prefilter_tree.cc; 1s local, remote-cache ... (4 actions running)
+[27 / 30] Compiling re2/prefilter.cc; 0s local, remote-cache
+Target //:cache_probe up-to-date:
+  bazel-bin/cache_probe
+INFO: Elapsed time: 21.299s, Critical Path: 1.81s
+INFO: 30 processes: 2 remote cache hit, 5 internal, 23 local.
+INFO: Build completed successfully, 30 total actions

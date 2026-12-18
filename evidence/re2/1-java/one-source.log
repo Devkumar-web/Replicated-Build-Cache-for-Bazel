@@ -1,0 +1,17 @@
+INFO: Invocation ID: b7eb249a-1427-4809-b923-393373019e31
+Loading: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //:cache_probe (1 packages loaded, 0 targets configured)
+Analyzing: target //:cache_probe (29 packages loaded, 6 targets configured)
+Analyzing: target //:cache_probe (29 packages loaded, 6 targets configured)
+Analyzing: target //:cache_probe (33 packages loaded, 175 targets configured)
+INFO: Analyzed target //:cache_probe (36 packages loaded, 202 targets configured).
+INFO: Found 1 target...
+[0 / 28] [Prepa] BazelWorkspaceStatusAction stable-status.txt
+[16 / 30] Compiling re2/stringpiece.cc; 0s local, remote-cache ... (3 actions, 2 running)
+Target //:cache_probe up-to-date:
+  bazel-bin/cache_probe
+INFO: Elapsed time: 11.299s, Critical Path: 1.20s
+INFO: 30 processes: 22 remote cache hit, 5 internal, 3 local.
+INFO: Build completed successfully, 30 total actions

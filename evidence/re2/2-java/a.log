@@ -1,0 +1,22 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.12)
+
+2026-12-14T10:44:39.341Z  INFO 10396 --- [           main] dev.buildcache.Gateway                   : Starting Gateway v0.6.0 using Java 21.0.13.1 with PID 10396 (/workspace/replicated-build-cache/bin/gateway.jar started by agent in /workspace/replicated-build-cache)
+2026-12-14T10:44:39.345Z  INFO 10396 --- [           main] dev.buildcache.Gateway                   : No active profile set, falling back to 1 default profile: "default"
+2026-12-14T10:44:40.886Z  INFO 10396 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 60933 (http)
+2026-12-14T10:44:40.903Z  INFO 10396 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-14T10:44:40.904Z  INFO 10396 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-12-14T10:44:40.943Z  INFO 10396 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-14T10:44:40.945Z  INFO 10396 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1507 ms
+2026-12-14T10:44:42.155Z  INFO 10396 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 60933 (http) with context path '/'
+2026-12-14T10:44:42.182Z  INFO 10396 --- [           main] dev.buildcache.Gateway                   : Started Gateway in 3.928 seconds (process running for 4.665)
+2026-12-14T10:44:42.312Z  INFO 10396 --- [.1-60933-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-14T10:44:42.312Z  INFO 10396 --- [.1-60933-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-14T10:44:42.314Z  INFO 10396 --- [.1-60933-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms

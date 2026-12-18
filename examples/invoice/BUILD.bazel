@@ -1,0 +1,4 @@
+cc_binary(
+    name = "invoice",
+    srcs = ["invoice.cc", "main.cc", "invoice.h"],
+)

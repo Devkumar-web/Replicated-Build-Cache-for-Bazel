@@ -1,0 +1,24 @@
+Loading: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //:cache_probe (1 packages loaded, 0 targets configured)
+Analyzing: target //:cache_probe (29 packages loaded, 6 targets configured)
+Analyzing: target //:cache_probe (29 packages loaded, 6 targets configured)
+Analyzing: target //:cache_probe (32 packages loaded, 125 targets configured)
+INFO: Analyzed target //:cache_probe (36 packages loaded, 202 targets configured).
+INFO: Found 1 target...
+[0 / 6] [Prepa] BazelWorkspaceStatusAction stable-status.txt
+[9 / 30] Compiling re2/tostring.cc; 0s local ... (2 actions, 1 running)
+[12 / 30] Compiling re2/stringpiece.cc; 0s local ... (2 actions, 1 running)
+[15 / 30] Compiling re2/set.cc; 0s local ... (2 actions, 1 running)
+[16 / 30] Compiling re2/dfa.cc; 1s local ... (2 actions running)
+[18 / 30] Compiling re2/filtered_re2.cc; 0s local ... (2 actions running)
+[21 / 30] Compiling re2/prog.cc; 0s local ... (2 actions, 1 running)
+[22 / 30] Compiling re2/prog.cc; 1s local ... (2 actions, 1 running)
+[24 / 30] Compiling re2/prefilter_tree.cc; 1s local ... (2 actions, 1 running)
+[26 / 30] Compiling re2/prefilter.cc; 0s local ... (2 actions, 1 running)
+Target //:cache_probe up-to-date:
+  bazel-bin/cache_probe
+INFO: Elapsed time: 21.144s, Critical Path: 1.90s
+INFO: 30 processes: 5 internal, 25 local.
+INFO: Build completed successfully, 30 total actions

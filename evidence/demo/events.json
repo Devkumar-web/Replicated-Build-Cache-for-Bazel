@@ -1,0 +1,26 @@
+[
+  {
+    "event": "Replacement volume repaired",
+    "blobs": 3,
+    "bytes": 750000,
+    "seconds": 6.193,
+    "healthy_read_median_ms": 30.22,
+    "repair_read_median_ms": 19.88,
+    "repair_samples": 112
+  },
+  {
+    "event": "Same-size corruption repaired and checksum verified",
+    "hash": "6d40de16c67dd600d6b603179984ff518271f699effb254ab1572b43f79ab2e8"
+  },
+  {
+    "event": "Gateway restart preserved action and replicas"
+  },
+  {
+    "event": "LRU evicted cold action while shared output stayed readable",
+    "concurrent_reads": 4,
+    "physical_bytes": 1800000.0
+  },
+  {
+    "event": "Partial upload reclaimed after grace interval"
+  }
+]

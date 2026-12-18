@@ -1,0 +1,24 @@
+INFO: Invocation ID: 42be155b-d066-4f8b-93dc-70203c7e95ea
+Loading: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //:cache_probe (1 packages loaded, 0 targets configured)
+Analyzing: target //:cache_probe (32 packages loaded, 125 targets configured)
+INFO: Analyzed target //:cache_probe (36 packages loaded, 202 targets configured).
+INFO: Found 1 target...
+[0 / 28] [Prepa] BazelWorkspaceStatusAction stable-status.txt
+[4 / 30] Compiling util/strutil.cc; 1s local, remote-cache ... (4 actions running)
+[10 / 30] Compiling re2/bitstate.cc; 0s local, remote-cache ... (4 actions running)
+[12 / 30] Compiling re2/compile.cc; 0s local, remote-cache ... (4 actions running)
+[15 / 30] Compiling re2/dfa.cc; 0s local, remote-cache ... (3 actions, 2 running)
+[16 / 30] Compiling re2/set.cc; 1s local, remote-cache ... (3 actions, 2 running)
+[19 / 30] Compiling re2/mimics_pcre.cc; 0s local, remote-cache ... ( 1 action running)
+[20 / 30] Compiling re2/re2.cc; 1s local, remote-cache ... (4 actions running)
+[23 / 30] Compiling re2/prog.cc; 0s local, remote-cache ... (4 actions running)
+[24 / 30] Compiling re2/parse.cc; 1s local, remote-cache ... (4 actions running)
+[28 / 30] [Prepa] Linking libre2.a
+Target //:cache_probe up-to-date:
+  bazel-bin/cache_probe
+INFO: Elapsed time: 16.500s, Critical Path: 2.18s
+INFO: 30 processes: 5 internal, 25 local.
+INFO: Build completed successfully, 30 total actions

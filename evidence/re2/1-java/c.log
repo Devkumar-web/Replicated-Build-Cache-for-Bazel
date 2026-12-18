@@ -1,0 +1,22 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.12)
+
+2026-12-14T10:37:46.171Z  INFO 3703 --- [           main] dev.buildcache.Gateway                   : Starting Gateway v0.6.0 using Java 21.0.13.1 with PID 3703 (/workspace/replicated-build-cache/bin/gateway.jar started by agent in /workspace/replicated-build-cache)
+2026-12-14T10:37:46.174Z  INFO 3703 --- [           main] dev.buildcache.Gateway                   : No active profile set, falling back to 1 default profile: "default"
+2026-12-14T10:37:47.917Z  INFO 3703 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 43053 (http)
+2026-12-14T10:37:47.942Z  INFO 3703 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-14T10:37:47.943Z  INFO 3703 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-12-14T10:37:47.981Z  INFO 3703 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-14T10:37:47.983Z  INFO 3703 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1734 ms
+2026-12-14T10:37:48.990Z  INFO 3703 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 43053 (http) with context path '/'
+2026-12-14T10:37:49.036Z  INFO 3703 --- [           main] dev.buildcache.Gateway                   : Started Gateway in 3.611 seconds (process running for 4.174)
+2026-12-14T10:37:49.085Z  INFO 3703 --- [.1-43053-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-14T10:37:49.085Z  INFO 3703 --- [.1-43053-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-14T10:37:49.086Z  INFO 3703 --- [.1-43053-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms

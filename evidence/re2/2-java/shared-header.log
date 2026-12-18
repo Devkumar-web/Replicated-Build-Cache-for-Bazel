@@ -1,0 +1,28 @@
+INFO: Invocation ID: 5b2e7647-b958-4372-a508-8bd2c4e8833d
+Loading: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //:cache_probe (1 packages loaded, 0 targets configured)
+Analyzing: target //:cache_probe (29 packages loaded, 6 targets configured)
+Analyzing: target //:cache_probe (29 packages loaded, 6 targets configured)
+Analyzing: target //:cache_probe (32 packages loaded, 125 targets configured)
+INFO: Analyzed target //:cache_probe (36 packages loaded, 202 targets configured).
+INFO: Found 1 target...
+[0 / 28] [Prepa] BazelWorkspaceStatusAction stable-status.txt
+[5 / 30] Compiling testinstall.cc; 0s local, remote-cache ... (3 actions, 2 running)
+[10 / 30] Compiling re2/bitstate.cc; 0s local, remote-cache ... (4 actions running)
+[11 / 30] Compiling re2/bitstate.cc; 1s local, remote-cache ... (3 actions, 2 running)
+[14 / 30] Compiling re2/compile.cc; 0s local, remote-cache ... (3 actions, 2 running)
+[16 / 30] Compiling re2/dfa.cc; 0s local, remote-cache ... (3 actions, 2 running)
+[17 / 30] Compiling re2/regexp.cc; 1s local, remote-cache ... (4 actions running)
+[18 / 30] Compiling re2/filtered_re2.cc; 1s local, remote-cache ... (4 actions running)
+[21 / 30] Compiling re2/nfa.cc; 0s local, remote-cache ... (4 actions running)
+[22 / 30] Compiling re2/prog.cc; 1s local, remote-cache ... (4 actions running)
+[24 / 30] Compiling re2/prefilter_tree.cc; 0s local, remote-cache ... (4 actions running)
+[27 / 30] Compiling re2/prefilter.cc; 0s local, remote-cache
+[29 / 30] Linking cache_probe; Downloading cache_probe, 1.2 MiB / 1.2 MiB; 0s remote-cache
+Target //:cache_probe up-to-date:
+  bazel-bin/cache_probe
+INFO: Elapsed time: 22.904s, Critical Path: 2.41s
+INFO: 30 processes: 2 remote cache hit, 5 internal, 23 local.
+INFO: Build completed successfully, 30 total actions

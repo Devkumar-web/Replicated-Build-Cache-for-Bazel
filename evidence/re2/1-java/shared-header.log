@@ -1,0 +1,25 @@
+INFO: Invocation ID: 86fbfc80-c62e-47ad-adf7-8478c2a616fd
+Loading: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //:cache_probe (1 packages loaded, 0 targets configured)
+Analyzing: target //:cache_probe (29 packages loaded, 6 targets configured)
+Analyzing: target //:cache_probe (29 packages loaded, 6 targets configured)
+Analyzing: target //:cache_probe (33 packages loaded, 127 targets configured)
+INFO: Analyzed target //:cache_probe (36 packages loaded, 202 targets configured).
+INFO: Found 1 target...
+[0 / 28] [Prepa] BazelWorkspaceStatusAction stable-status.txt
+[11 / 30] Compiling re2/bitstate.cc; 0s local, remote-cache ... (3 actions, 2 running)
+[13 / 30] Compiling re2/compile.cc; 0s local, remote-cache ... (4 actions running)
+[15 / 30] Compiling re2/set.cc; 0s local, remote-cache ... (4 actions running)
+[17 / 30] Compiling re2/regexp.cc; 0s local, remote-cache ... (4 actions running)
+[20 / 30] Compiling re2/re2.cc; 0s local, remote-cache ... (4 actions running)
+[22 / 30] Compiling re2/prog.cc; 0s local, remote-cache ... (4 actions running)
+[23 / 30] Compiling re2/onepass.cc; 1s local, remote-cache ... (4 actions running)
+[24 / 30] Compiling re2/prefilter_tree.cc; 1s local, remote-cache ... (4 actions running)
+[27 / 30] Compiling re2/prefilter.cc; 0s local, remote-cache
+Target //:cache_probe up-to-date:
+  bazel-bin/cache_probe
+INFO: Elapsed time: 19.537s, Critical Path: 2.12s
+INFO: 30 processes: 2 remote cache hit, 5 internal, 23 local.
+INFO: Build completed successfully, 30 total actions

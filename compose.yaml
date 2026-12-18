@@ -1,0 +1,37 @@
+name: replicated-build-cache
+x-cache: &cache
+  image: eclipse-temurin:21-jre-jammy
+  command: ["java", "-XX:ActiveProcessorCount=2", "-Xmx128m", "-jar", "/app/gateway.jar"]
+  environment: &settings
+    SERVER_ADDRESS: 0.0.0.0
+    CACHE_ROOT: /data
+    CACHE_STORAGE_ADMIN: "true"
+  restart: "no"
+services:
+  gateway:
+    <<: *cache
+    ports: ["127.0.0.1:17892:17891"]
+    environment:
+      <<: *settings
+      CACHE_STORAGE_ADMIN: "false"
+      CACHE_REPLICA_BUDGET: "8589934592"
+      CACHE_REPAIR_BYTES_PER_SECOND: "4194304"
+      CACHE_ORPHAN_GRACE_MS: "300000"
+      CACHE_SCAN_MS: "30000"
+      CACHE_NODES: a=http://node-a:17891,b=http://node-b:17891,c=http://node-c:17891
+    volumes: ["./bin/gateway.jar:/app/gateway.jar:ro", "metadata:/data"]
+    depends_on: [node-a, node-b, node-c]
+  node-a:
+    <<: *cache
+    volumes: ["./bin/gateway.jar:/app/gateway.jar:ro", "storage-a:/data"]
+  node-b:
+    <<: *cache
+    volumes: ["./bin/gateway.jar:/app/gateway.jar:ro", "storage-b:/data"]
+  node-c:
+    <<: *cache
+    volumes: ["./bin/gateway.jar:/app/gateway.jar:ro", "storage-c:/data"]
+volumes:
+  metadata: {}
+  storage-a: {}
+  storage-b: {}
+  storage-c: {}

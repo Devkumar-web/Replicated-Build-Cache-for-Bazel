@@ -1,0 +1,179 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.12)
+
+2026-12-14T10:44:53.661Z  INFO 10519 --- [           main] dev.buildcache.Gateway                   : Starting Gateway v0.6.0 using Java 21.0.13.1 with PID 10519 (/workspace/replicated-build-cache/bin/gateway.jar started by agent in /workspace/replicated-build-cache)
+2026-12-14T10:44:53.665Z  INFO 10519 --- [           main] dev.buildcache.Gateway                   : No active profile set, falling back to 1 default profile: "default"
+2026-12-14T10:44:55.384Z  INFO 10519 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 43319 (http)
+2026-12-14T10:44:55.409Z  INFO 10519 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-14T10:44:55.410Z  INFO 10519 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-12-14T10:44:55.475Z  INFO 10519 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-14T10:44:55.477Z  INFO 10519 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1721 ms
+2026-12-14T10:44:56.621Z  INFO 10519 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 43319 (http) with context path '/'
+2026-12-14T10:44:56.661Z  INFO 10519 --- [           main] dev.buildcache.Gateway                   : Started Gateway in 3.869 seconds (process running for 4.694)
+2026-12-14T10:44:56.719Z  INFO 10519 --- [.1-43319-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-14T10:44:56.720Z  INFO 10519 --- [.1-43319-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-14T10:44:56.721Z  INFO 10519 --- [.1-43319-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-14T10:45:31.865Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=4c6526b506b4be5db82f4d700bfcc1d8136450a04bfb85502e03ab546722c2d2
+2026-12-14T10:45:31.873Z  INFO 10519 --- [.1-43319-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=b283b6ba4a66ac3b99032afec65f99e2275f5ff84cdd5c93182383082c518e79
+2026-12-14T10:45:31.882Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=f60fab5ca02f3a6095c135528742e96af764fbaed5f75c2898839544645a14bb
+2026-12-14T10:45:31.898Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=4cd24a2d371b6b9bde22669a4e8aacff43fe6916324791c350194724ac71d9fa
+2026-12-14T10:45:32.043Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=49e3181e68e1c9fe5a8fc24e74fa7d3b1e2744f49b412efd914cf2e0868de3b9
+2026-12-14T10:45:32.064Z  INFO 10519 --- [.1-43319-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=cbd67b56563366bea504de6a6d57d2bb7539a710f0186d4f25e5071a81368a30
+2026-12-14T10:45:32.072Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=c6689b577e7280526868191d428e0684f3898cfae8c8a66f1dabed342de49207
+2026-12-14T10:45:32.086Z  INFO 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=7b7611a8dd6b0f16ed70d8d8eac608ce269a93ecd92f3ef4529f0bb01d390a6f
+2026-12-14T10:45:32.242Z  INFO 10519 --- [.1-43319-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=6b540315a14fc9facf4d936ec89462336357283ba6a19bc6ba294d5f85466a2a
+2026-12-14T10:45:32.251Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c3e3091c0fa2449a2c6cb6f50cf6bd1f0ce89fb33eeca1075646d8b3dd4582d3
+2026-12-14T10:45:32.265Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=d59ebc4be68630e9e61fa5c1fef9e7b671aa27bce5d1617e6c0595dd55d43190
+2026-12-14T10:45:32.273Z  INFO 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=93e72f5d1d4478fb552e7a79908621f50e882d6b6f21a4287092c4beae6b42c5
+2026-12-14T10:45:32.368Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5849e7e339b14359dbe95eae1970fcd8b00570fd93ab6ea122966964f72abf40
+2026-12-14T10:45:32.383Z  INFO 10519 --- [.1-43319-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=ac22d66291a920dbbc56da324b2e51c7cba8dd96ab81080fdca583b6ea16d45c
+2026-12-14T10:45:32.412Z  INFO 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=283091d96851f499ac313364c89d607d9693b3fc17381bae61ceda254eac2711
+2026-12-14T10:45:32.440Z  INFO 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=396fa8dba5a6b59b76408efd6b254bb88cddae4b109a7cbb3a7b7dec67eb6826
+2026-12-14T10:45:32.487Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=3e4f95c368e0171846ef6c0d5980524f940117eb25193e6175d2d1ffce7db4f1
+2026-12-14T10:45:32.497Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=6ed84b182c7011b006a4d5d1f50fcfc271251e6d9316e6a530b209848f7a83ac
+2026-12-14T10:45:32.504Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=c88c35b64b1e66e5744c5b0fb73342bc7c3f4c8ae9266cf6c27366f5c19de5c7
+2026-12-14T10:45:32.509Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=80aaf7cee7d9e0d897cef23e8ca3ef6c7c84442e1ebe847898e592a8155c3272
+2026-12-14T10:45:32.578Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=775c7f9f71af67e27b6f15207d057dd17a49eb5d22b193af1562a77a858a26bd
+2026-12-14T10:45:32.593Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=a91f5d9394c4ebd3ed7ba7defa606db2f75502a4a07ad3089e3c74d019de88c9
+2026-12-14T10:45:32.601Z  INFO 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5c610c15a3f34691d7db3f32bc6bae6d982ffe6051d9a1dcaee9ecad5fca958f
+2026-12-14T10:45:32.639Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c513c01dca874e6c5c8643e3aa343d484d4eadc03a3326d53e977b851654e881
+2026-12-14T10:45:32.741Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=8ee5431d38de27c0f6986760bdc94acef96c8f2b3d4d46dc7c3eb3f0b2492eeb
+2026-12-14T10:45:32.749Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=e5f7b01812efe9454fbe8cab2468df0d9337040c73c1b0f292bea1f328aa0422
+2026-12-14T10:45:32.773Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=88785a1d37e78f4eb4e34e42db870f988b9a33170ad921fb0dc76e58acc5f0f6
+2026-12-14T10:45:32.784Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=a613096d7bde37c7f18302f0a2881aedff0973644f72b4d6f5a8ef2b88b6310f
+2026-12-14T10:45:32.845Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=aedceba8f4298ab71ea1a1ea5dfc70db81213b253311e45e1f46e612fd0ac556
+2026-12-14T10:45:32.852Z  INFO 10519 --- [.1-43319-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=c847c1336f3ffd21f47c46caf47f0e176257e99294a80776d467f8a2517e07bb
+2026-12-14T10:45:32.946Z  INFO 10519 --- [.1-43319-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=9184262a28d4254fa73cd3d31f1e5a458ef626853394009e6a66f20ace73abff
+2026-12-14T10:45:32.954Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=01463ea59251a00a8b73edf8540e3de4c5e91bb9ca8f0c831a846807d6573283
+2026-12-14T10:45:32.962Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=2fbb70dce861377b7419526baee6d19c0df23ab0e092794f1260e0c0077ec5ce
+2026-12-14T10:45:32.971Z  INFO 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=262b3c09321be508284a5d666c81da7b9908b8ae87a052bf7272137ca84c133c
+2026-12-14T10:45:33.042Z  INFO 10519 --- [.1-43319-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=19b8b96a5ae8bf6e76f798e5aa70201d2c55b1de6bd6f63d3460dfd891d2f5ac
+2026-12-14T10:45:33.050Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=d1473c834aedf721e5a8a3c58f131c82ff3b804c60100b3d0efaa3faf475e654
+2026-12-14T10:45:33.054Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=55dd29de33b365c21cc65273331eabeccd0c5aec9f297ccad8bf7d606e9abeb9
+2026-12-14T10:45:33.064Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=5055196355d22e407b1fea69c3c8240e9e4cf1771bba2f675fb91de34e30da82
+2026-12-14T10:45:33.137Z  INFO 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=92a823ec950060a887731b7258d1c886a38de0e3009f30742a4ddbf528757f76
+2026-12-14T10:45:33.144Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=523489cb89eea3601fd9e49a33b019640dec8d3a938f7793597b85fb6380c5ad
+2026-12-14T10:45:33.155Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5a5b18c0a870a3d51fe5374ba81116d099e0578c4ba9d7b1669d7f485051fddb
+2026-12-14T10:45:33.164Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5c26ac33380b6b026eaa3dad029958f5b4f159a5c0d9f7e6d4fe52c210b8f112
+2026-12-14T10:45:33.248Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=24bd67009012321f089cde1daa3cb277f8e806432ad1d9b35f35b552e78b9243
+2026-12-14T10:45:33.270Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=38aaf6fc20c64bdad6a39fe661fc32b870eb5a00dbf231ab6535464a6fd41b6a
+2026-12-14T10:45:33.294Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=beeb665feb6b6da9ee34759a89c8f26c0fde1c4d36e40cdfe0e8dafaf0cd833c
+2026-12-14T10:45:33.297Z  INFO 10519 --- [.1-43319-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=d0b3ed891bfbcb4f99df187a3b20b08533ecc67b1652af0fe5f72ecb76ebb8ef
+2026-12-14T10:45:33.389Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=183d5a774dbe041d417282f3339fd940a2a7e28fb13a5be4d253b6518703ce67
+2026-12-14T10:45:33.501Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=ed7e5fcc427ce030a4c4eb257d66e97170e6fd74ddbf67759a1478ecc05f40ec
+2026-12-14T10:45:45.000Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=4cd24a2d371b6b9bde22669a4e8aacff43fe6916324791c350194724ac71d9fa
+2026-12-14T10:45:45.008Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=c6689b577e7280526868191d428e0684f3898cfae8c8a66f1dabed342de49207
+2026-12-14T10:45:45.039Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=7b7611a8dd6b0f16ed70d8d8eac608ce269a93ecd92f3ef4529f0bb01d390a6f
+2026-12-14T10:45:45.050Z  INFO 10519 --- [.1-43319-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=b283b6ba4a66ac3b99032afec65f99e2275f5ff84cdd5c93182383082c518e79
+2026-12-14T10:45:45.143Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=f60fab5ca02f3a6095c135528742e96af764fbaed5f75c2898839544645a14bb
+2026-12-14T10:45:45.148Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=6b540315a14fc9facf4d936ec89462336357283ba6a19bc6ba294d5f85466a2a
+2026-12-14T10:45:45.152Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=93e72f5d1d4478fb552e7a79908621f50e882d6b6f21a4287092c4beae6b42c5
+2026-12-14T10:45:45.157Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=4c6526b506b4be5db82f4d700bfcc1d8136450a04bfb85502e03ab546722c2d2
+2026-12-14T10:45:45.201Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5849e7e339b14359dbe95eae1970fcd8b00570fd93ab6ea122966964f72abf40
+2026-12-14T10:45:45.208Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=ac22d66291a920dbbc56da324b2e51c7cba8dd96ab81080fdca583b6ea16d45c
+2026-12-14T10:45:45.236Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=49e3181e68e1c9fe5a8fc24e74fa7d3b1e2744f49b412efd914cf2e0868de3b9
+2026-12-14T10:45:45.252Z  INFO 10519 --- [.1-43319-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=cbd67b56563366bea504de6a6d57d2bb7539a710f0186d4f25e5071a81368a30
+2026-12-14T10:45:45.299Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=3e4f95c368e0171846ef6c0d5980524f940117eb25193e6175d2d1ffce7db4f1
+2026-12-14T10:45:45.303Z  INFO 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=c88c35b64b1e66e5744c5b0fb73342bc7c3f4c8ae9266cf6c27366f5c19de5c7
+2026-12-14T10:45:45.379Z  INFO 10519 --- [.1-43319-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c3e3091c0fa2449a2c6cb6f50cf6bd1f0ce89fb33eeca1075646d8b3dd4582d3
+2026-12-14T10:45:45.386Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=775c7f9f71af67e27b6f15207d057dd17a49eb5d22b193af1562a77a858a26bd
+2026-12-14T10:45:45.397Z  INFO 10519 --- [.1-43319-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=d59ebc4be68630e9e61fa5c1fef9e7b671aa27bce5d1617e6c0595dd55d43190
+2026-12-14T10:45:45.409Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=a91f5d9394c4ebd3ed7ba7defa606db2f75502a4a07ad3089e3c74d019de88c9
+2026-12-14T10:45:45.493Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=283091d96851f499ac313364c89d607d9693b3fc17381bae61ceda254eac2711
+2026-12-14T10:45:45.503Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=396fa8dba5a6b59b76408efd6b254bb88cddae4b109a7cbb3a7b7dec67eb6826
+2026-12-14T10:45:45.585Z  INFO 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=6ed84b182c7011b006a4d5d1f50fcfc271251e6d9316e6a530b209848f7a83ac
+2026-12-14T10:45:45.594Z  INFO 10519 --- [.1-43319-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=80aaf7cee7d9e0d897cef23e8ca3ef6c7c84442e1ebe847898e592a8155c3272
+2026-12-14T10:45:45.652Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c513c01dca874e6c5c8643e3aa343d484d4eadc03a3326d53e977b851654e881
+2026-12-14T10:45:45.657Z  INFO 10519 --- [.1-43319-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5c610c15a3f34691d7db3f32bc6bae6d982ffe6051d9a1dcaee9ecad5fca958f
+2026-12-14T10:45:45.741Z  INFO 10519 --- [.1-43319-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=a613096d7bde37c7f18302f0a2881aedff0973644f72b4d6f5a8ef2b88b6310f
+2026-12-14T10:45:45.747Z  INFO 10519 --- [.1-43319-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=88785a1d37e78f4eb4e34e42db870f988b9a33170ad921fb0dc76e58acc5f0f6
+2026-12-14T10:45:45.796Z  INFO 10519 --- [.1-43319-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=9184262a28d4254fa73cd3d31f1e5a458ef626853394009e6a66f20ace73abff
+2026-12-14T10:45:45.805Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=01463ea59251a00a8b73edf8540e3de4c5e91bb9ca8f0c831a846807d6573283
+2026-12-14T10:45:45.905Z  INFO 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=55dd29de33b365c21cc65273331eabeccd0c5aec9f297ccad8bf7d606e9abeb9
+2026-12-14T10:45:45.952Z  INFO 10519 --- [.1-43319-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=d1473c834aedf721e5a8a3c58f131c82ff3b804c60100b3d0efaa3faf475e654
+2026-12-14T10:45:46.001Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=92a823ec950060a887731b7258d1c886a38de0e3009f30742a4ddbf528757f76
+2026-12-14T10:45:46.008Z  INFO 10519 --- [.1-43319-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=523489cb89eea3601fd9e49a33b019640dec8d3a938f7793597b85fb6380c5ad
+2026-12-14T10:45:46.099Z  INFO 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=beeb665feb6b6da9ee34759a89c8f26c0fde1c4d36e40cdfe0e8dafaf0cd833c
+2026-12-14T10:45:46.106Z  INFO 10519 --- [.1-43319-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=38aaf6fc20c64bdad6a39fe661fc32b870eb5a00dbf231ab6535464a6fd41b6a
+2026-12-14T10:45:46.180Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=d0b3ed891bfbcb4f99df187a3b20b08533ecc67b1652af0fe5f72ecb76ebb8ef
+2026-12-14T10:45:46.188Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=24bd67009012321f089cde1daa3cb277f8e806432ad1d9b35f35b552e78b9243
+2026-12-14T10:45:46.284Z  INFO 10519 --- [.1-43319-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5a5b18c0a870a3d51fe5374ba81116d099e0578c4ba9d7b1669d7f485051fddb
+2026-12-14T10:45:46.293Z  INFO 10519 --- [.1-43319-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5c26ac33380b6b026eaa3dad029958f5b4f159a5c0d9f7e6d4fe52c210b8f112
+2026-12-14T10:45:46.376Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=5055196355d22e407b1fea69c3c8240e9e4cf1771bba2f675fb91de34e30da82
+2026-12-14T10:45:46.382Z  INFO 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=19b8b96a5ae8bf6e76f798e5aa70201d2c55b1de6bd6f63d3460dfd891d2f5ac
+2026-12-14T10:45:46.450Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=aedceba8f4298ab71ea1a1ea5dfc70db81213b253311e45e1f46e612fd0ac556
+2026-12-14T10:45:46.462Z  INFO 10519 --- [.1-43319-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=c847c1336f3ffd21f47c46caf47f0e176257e99294a80776d467f8a2517e07bb
+2026-12-14T10:45:46.479Z  INFO 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=262b3c09321be508284a5d666c81da7b9908b8ae87a052bf7272137ca84c133c
+2026-12-14T10:45:46.485Z  INFO 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=2fbb70dce861377b7419526baee6d19c0df23ab0e092794f1260e0c0077ec5ce
+2026-12-14T10:46:10.853Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=183d5a774dbe041d417282f3339fd940a2a7e28fb13a5be4d253b6518703ce67
+2026-12-14T10:46:11.018Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=a hash=ed7e5fcc427ce030a4c4eb257d66e97170e6fd74ddbf67759a1478ecc05f40ec
+2026-12-14T10:46:22.808Z  WARN 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=c6689b577e7280526868191d428e0684f3898cfae8c8a66f1dabed342de49207
+2026-12-14T10:46:22.813Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c6689b577e7280526868191d428e0684f3898cfae8c8a66f1dabed342de49207
+2026-12-14T10:46:22.837Z  INFO 10519 --- [.1-43319-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=4cd24a2d371b6b9bde22669a4e8aacff43fe6916324791c350194724ac71d9fa
+2026-12-14T10:46:22.842Z  WARN 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=7b7611a8dd6b0f16ed70d8d8eac608ce269a93ecd92f3ef4529f0bb01d390a6f
+2026-12-14T10:46:22.847Z  INFO 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=7b7611a8dd6b0f16ed70d8d8eac608ce269a93ecd92f3ef4529f0bb01d390a6f
+2026-12-14T10:46:22.847Z  WARN 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=b283b6ba4a66ac3b99032afec65f99e2275f5ff84cdd5c93182383082c518e79
+2026-12-14T10:46:22.857Z  INFO 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=b283b6ba4a66ac3b99032afec65f99e2275f5ff84cdd5c93182383082c518e79
+2026-12-14T10:46:22.912Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=93e72f5d1d4478fb552e7a79908621f50e882d6b6f21a4287092c4beae6b42c5
+2026-12-14T10:46:22.943Z  INFO 10519 --- [.1-43319-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=6b540315a14fc9facf4d936ec89462336357283ba6a19bc6ba294d5f85466a2a
+2026-12-14T10:46:22.944Z  WARN 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=4c6526b506b4be5db82f4d700bfcc1d8136450a04bfb85502e03ab546722c2d2
+2026-12-14T10:46:22.955Z  INFO 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=4c6526b506b4be5db82f4d700bfcc1d8136450a04bfb85502e03ab546722c2d2
+2026-12-14T10:46:22.963Z  INFO 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=f60fab5ca02f3a6095c135528742e96af764fbaed5f75c2898839544645a14bb
+2026-12-14T10:46:23.001Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5849e7e339b14359dbe95eae1970fcd8b00570fd93ab6ea122966964f72abf40
+2026-12-14T10:46:23.002Z  WARN 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=ac22d66291a920dbbc56da324b2e51c7cba8dd96ab81080fdca583b6ea16d45c
+2026-12-14T10:46:23.008Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=ac22d66291a920dbbc56da324b2e51c7cba8dd96ab81080fdca583b6ea16d45c
+2026-12-14T10:46:23.060Z  WARN 10519 --- [.1-43319-exec-2] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=cbd67b56563366bea504de6a6d57d2bb7539a710f0186d4f25e5071a81368a30
+2026-12-14T10:46:23.069Z  INFO 10519 --- [.1-43319-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=cbd67b56563366bea504de6a6d57d2bb7539a710f0186d4f25e5071a81368a30
+2026-12-14T10:46:23.074Z  WARN 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=49e3181e68e1c9fe5a8fc24e74fa7d3b1e2744f49b412efd914cf2e0868de3b9
+2026-12-14T10:46:23.078Z  INFO 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=49e3181e68e1c9fe5a8fc24e74fa7d3b1e2744f49b412efd914cf2e0868de3b9
+2026-12-14T10:46:23.099Z  WARN 10519 --- [.1-43319-exec-3] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=c88c35b64b1e66e5744c5b0fb73342bc7c3f4c8ae9266cf6c27366f5c19de5c7
+2026-12-14T10:46:23.104Z  INFO 10519 --- [.1-43319-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c88c35b64b1e66e5744c5b0fb73342bc7c3f4c8ae9266cf6c27366f5c19de5c7
+2026-12-14T10:46:23.109Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=3e4f95c368e0171846ef6c0d5980524f940117eb25193e6175d2d1ffce7db4f1
+2026-12-14T10:46:23.156Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=d59ebc4be68630e9e61fa5c1fef9e7b671aa27bce5d1617e6c0595dd55d43190
+2026-12-14T10:46:23.161Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c3e3091c0fa2449a2c6cb6f50cf6bd1f0ce89fb33eeca1075646d8b3dd4582d3
+2026-12-14T10:46:23.193Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=a91f5d9394c4ebd3ed7ba7defa606db2f75502a4a07ad3089e3c74d019de88c9
+2026-12-14T10:46:23.205Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=775c7f9f71af67e27b6f15207d057dd17a49eb5d22b193af1562a77a858a26bd
+2026-12-14T10:46:23.251Z  INFO 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=396fa8dba5a6b59b76408efd6b254bb88cddae4b109a7cbb3a7b7dec67eb6826
+2026-12-14T10:46:23.256Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=283091d96851f499ac313364c89d607d9693b3fc17381bae61ceda254eac2711
+2026-12-14T10:46:23.310Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=6ed84b182c7011b006a4d5d1f50fcfc271251e6d9316e6a530b209848f7a83ac
+2026-12-14T10:46:23.315Z  INFO 10519 --- [.1-43319-exec-2] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=e5f7b01812efe9454fbe8cab2468df0d9337040c73c1b0f292bea1f328aa0422
+2026-12-14T10:46:23.339Z  INFO 10519 --- [.1-43319-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=8ee5431d38de27c0f6986760bdc94acef96c8f2b3d4d46dc7c3eb3f0b2492eeb
+2026-12-14T10:46:23.343Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=80aaf7cee7d9e0d897cef23e8ca3ef6c7c84442e1ebe847898e592a8155c3272
+2026-12-14T10:46:23.378Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5c610c15a3f34691d7db3f32bc6bae6d982ffe6051d9a1dcaee9ecad5fca958f
+2026-12-14T10:46:23.388Z  INFO 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=c513c01dca874e6c5c8643e3aa343d484d4eadc03a3326d53e977b851654e881
+2026-12-14T10:46:23.395Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=c847c1336f3ffd21f47c46caf47f0e176257e99294a80776d467f8a2517e07bb
+2026-12-14T10:46:23.402Z  INFO 10519 --- [.1-43319-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=aedceba8f4298ab71ea1a1ea5dfc70db81213b253311e45e1f46e612fd0ac556
+2026-12-14T10:46:23.463Z  INFO 10519 --- [.1-43319-exec-5] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=88785a1d37e78f4eb4e34e42db870f988b9a33170ad921fb0dc76e58acc5f0f6
+2026-12-14T10:46:23.469Z  INFO 10519 --- [.1-43319-exec-9] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=a613096d7bde37c7f18302f0a2881aedff0973644f72b4d6f5a8ef2b88b6310f
+2026-12-14T10:46:23.469Z  WARN 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=2fbb70dce861377b7419526baee6d19c0df23ab0e092794f1260e0c0077ec5ce
+2026-12-14T10:46:23.478Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=2fbb70dce861377b7419526baee6d19c0df23ab0e092794f1260e0c0077ec5ce
+2026-12-14T10:46:23.483Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=262b3c09321be508284a5d666c81da7b9908b8ae87a052bf7272137ca84c133c
+2026-12-14T10:46:23.555Z  INFO 10519 --- [.1-43319-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=5055196355d22e407b1fea69c3c8240e9e4cf1771bba2f675fb91de34e30da82
+2026-12-14T10:46:23.563Z  INFO 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=19b8b96a5ae8bf6e76f798e5aa70201d2c55b1de6bd6f63d3460dfd891d2f5ac
+2026-12-14T10:46:23.564Z  WARN 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=9184262a28d4254fa73cd3d31f1e5a458ef626853394009e6a66f20ace73abff
+2026-12-14T10:46:23.571Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=9184262a28d4254fa73cd3d31f1e5a458ef626853394009e6a66f20ace73abff
+2026-12-14T10:46:23.573Z  WARN 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=01463ea59251a00a8b73edf8540e3de4c5e91bb9ca8f0c831a846807d6573283
+2026-12-14T10:46:23.580Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=01463ea59251a00a8b73edf8540e3de4c5e91bb9ca8f0c831a846807d6573283
+2026-12-14T10:46:23.648Z  INFO 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5c26ac33380b6b026eaa3dad029958f5b4f159a5c0d9f7e6d4fe52c210b8f112
+2026-12-14T10:46:23.656Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=55dd29de33b365c21cc65273331eabeccd0c5aec9f297ccad8bf7d606e9abeb9
+2026-12-14T10:46:23.663Z  INFO 10519 --- [.1-43319-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=5a5b18c0a870a3d51fe5374ba81116d099e0578c4ba9d7b1669d7f485051fddb
+2026-12-14T10:46:23.669Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=d1473c834aedf721e5a8a3c58f131c82ff3b804c60100b3d0efaa3faf475e654
+2026-12-14T10:46:23.704Z  WARN 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=d0b3ed891bfbcb4f99df187a3b20b08533ecc67b1652af0fe5f72ecb76ebb8ef
+2026-12-14T10:46:23.711Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=d0b3ed891bfbcb4f99df187a3b20b08533ecc67b1652af0fe5f72ecb76ebb8ef
+2026-12-14T10:46:23.738Z  INFO 10519 --- [.1-43319-exec-6] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=24bd67009012321f089cde1daa3cb277f8e806432ad1d9b35f35b552e78b9243
+2026-12-14T10:46:23.743Z  INFO 10519 --- [.1-43319-exec-3] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=523489cb89eea3601fd9e49a33b019640dec8d3a938f7793597b85fb6380c5ad
+2026-12-14T10:46:23.745Z  WARN 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=92a823ec950060a887731b7258d1c886a38de0e3009f30742a4ddbf528757f76
+2026-12-14T10:46:23.749Z  INFO 10519 --- [.1-43319-exec-8] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=92a823ec950060a887731b7258d1c886a38de0e3009f30742a4ddbf528757f76
+2026-12-14T10:46:23.839Z  INFO 10519 --- [.1-43319-exec-7] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=38aaf6fc20c64bdad6a39fe661fc32b870eb5a00dbf231ab6535464a6fd41b6a
+2026-12-14T10:46:23.842Z  WARN 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=beeb665feb6b6da9ee34759a89c8f26c0fde1c4d36e40cdfe0e8dafaf0cd833c
+2026-12-14T10:46:23.846Z  INFO 10519 --- [1-43319-exec-10] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=beeb665feb6b6da9ee34759a89c8f26c0fde1c4d36e40cdfe0e8dafaf0cd833c
+2026-12-14T10:46:23.891Z  INFO 10519 --- [.1-43319-exec-4] dev.buildcache.ReplicaSet                : Replica GET served node=c hash=183d5a774dbe041d417282f3339fd940a2a7e28fb13a5be4d253b6518703ce67
+2026-12-14T10:46:23.990Z  WARN 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET failed node=a hash=ed7e5fcc427ce030a4c4eb257d66e97170e6fd74ddbf67759a1478ecc05f40ec
+2026-12-14T10:46:24.004Z  INFO 10519 --- [.1-43319-exec-1] dev.buildcache.ReplicaSet                : Replica GET served node=b hash=ed7e5fcc427ce030a4c4eb257d66e97170e6fd74ddbf67759a1478ecc05f40ec
